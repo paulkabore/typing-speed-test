@@ -50,8 +50,7 @@ input {
 }
 
 button,
-input,
-textarea {
+input {
   font: inherit;
 }
 
