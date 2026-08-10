@@ -138,7 +138,7 @@ const start = () => {
     gamePage.classList.toggle("hidden");
     resultsPage.classList.toggle("hidden");
     hydrateOutputNodes(gotNewHighScore);
-  }, 6 * 1_000);
+  }, 60 * 1_000);
 };
 
 const hydrateOutputNodes = (gotNewHighScore) => {
