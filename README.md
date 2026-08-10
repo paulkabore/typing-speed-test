@@ -62,4 +62,4 @@ I still write poor js code and would like to focus on modularity transition to T
 ## Author
 
 - Website - [Paul Kabore](https://www.github.com/paulkabore)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/paulkabore)
+- Frontend Mentor - [@paulkabore](https://www.frontendmentor.io/profile/paulkabore)
